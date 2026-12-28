@@ -78,7 +78,7 @@ class MainWindow(QMainWindow):
         while True:
             await self.option_clicked.wait()
             if self.selected_option not in options:
-                self.print_main("\ninvalid option, please select a valid option)
+                self.print_main("\ninvalid option, please select a valid option")
                 self.option_clicked.clear()
             else:
                 break
