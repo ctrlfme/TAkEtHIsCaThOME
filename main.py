@@ -78,14 +78,14 @@ class MainWindow(QMainWindow):
         while True:
             await self.option_clicked.wait()
             if self.selected_option not in options:
-                self.print_main("\ninvalid option, please select a valid option")
+                self.print_main("\ninvalid option, please select a valid option)
                 self.option_clicked.clear()
             else:
                 break
     async def ifOption(self, options=[]):
         for i,o in enumerate(options):
             if i == self.selected_option - 1:
-                await options[i]() #i used my maximum brain power here.
+                await o() #i used my maximum brain power here.
 
     # Option selection function
     def option_selected(self, option_number):
